@@ -14,7 +14,7 @@ print("\033[96m" + "~" * 52)
 print("         TURBO V16 — YOUR MOM'S FAV SCRIPTER")
 print("~" * 52 + "\033[0m")
 
-_owner_in = 1231812641799012425
+_owner_in = "1231812641799012425"
 OWNER_ID = _owner_in if _owner_in.isdigit() else "1231812641799012425"
 
 print("\033[93m[?] ENTER BOT TOKEN ONE PER LINE ")
@@ -293,7 +293,7 @@ def get_discord_menu_1():
         "╭・♡  ᴀɴꜱʜ ・ ɴᴄ ᴍᴇɴᴜ\n"
         "│\n"
         f"├・✧ ᴘʀᴇғɪx : {p}\n"
-        "├・✧ ᴏᴡɴᴇʀ  : <oc9u>\n"
+        "├・✧ ᴏᴡɴᴇʀ  : <ansh>\n"
         "├・✧ ᴛʏᴘᴇ   : sᴇʟғʙᴏᴛ\n"
         "│\n"
         "├・♡ sʏsᴛᴇᴍ\n"
